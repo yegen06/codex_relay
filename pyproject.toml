@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-relay"
+version = "0.1.0"
+description = "Feishu long-connection relay for Codex CLI"
+requires-python = ">=3.10"
+dependencies = [
+  "lark-oapi>=1.4.12",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

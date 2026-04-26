@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" fill="none">
+  <rect width="1200" height="520" fill="#F6F3EB"/>
+  <rect x="36" y="36" width="1128" height="448" rx="28" fill="#FFFDF8" stroke="#1E3A2F" stroke-width="3"/>
+
+  <text x="80" y="96" fill="#1E3A2F" font-family="Arial, sans-serif" font-size="34" font-weight="700">Feishu to Codex flow</text>
+  <text x="80" y="132" fill="#4B5E57" font-family="Arial, sans-serif" font-size="20">Lightweight mobile-first workflow without a heavier agent platform</text>
+
+  <rect x="80" y="190" width="220" height="180" rx="22" fill="#EAF4FF" stroke="#1E3A2F" stroke-width="3"/>
+  <text x="112" y="240" fill="#1E3A2F" font-family="Arial, sans-serif" font-size="26" font-weight="700">Phone</text>
+  <text x="112" y="280" fill="#1E3A2F" font-family="Arial, sans-serif" font-size="18">Feishu app</text>
+  <text x="112" y="312" fill="#4B5E57" font-family="Arial, sans-serif" font-size="16">Text, image, files</text>
+
+  <rect x="355" y="190" width="220" height="180" rx="22" fill="#EAFBF1" stroke="#1E3A2F" stroke-width="3"/>
+  <text x="388" y="240" fill="#1E3A2F" font-family="Arial, sans-serif" font-size="26" font-weight="700">Feishu bot</text>
+  <text x="388" y="280" fill="#1E3A2F" font-family="Arial, sans-serif" font-size="18">Long connection</text>
+  <text x="388" y="312" fill="#4B5E57" font-family="Arial, sans-serif" font-size="16">Private chat interface</text>
+
+  <rect x="630" y="170" width="260" height="220" rx="22" fill="#FFF1E8" stroke="#1E3A2F" stroke-width="3"/>
+  <text x="662" y="220" fill="#1E3A2F" font-family="Arial, sans-serif" font-size="26" font-weight="700">Codex Relay</text>
+  <text x="662" y="258" fill="#1E3A2F" font-family="Arial, sans-serif" font-size="18">Python service on server</text>
+  <text x="662" y="294" fill="#4B5E57" font-family="Arial, sans-serif" font-size="16">Session store, long jobs,</text>
+  <text x="662" y="318" fill="#4B5E57" font-family="Arial, sans-serif" font-size="16">image/file handling</text>
+
+  <rect x="945" y="190" width="180" height="180" rx="22" fill="#F4ECFF" stroke="#1E3A2F" stroke-width="3"/>
+  <text x="978" y="240" fill="#1E3A2F" font-family="Arial, sans-serif" font-size="26" font-weight="700">Codex</text>
+  <text x="978" y="280" fill="#1E3A2F" font-family="Arial, sans-serif" font-size="18">CLI</text>
+  <text x="978" y="312" fill="#4B5E57" font-family="Arial, sans-serif" font-size="16">Server-side execution</text>
+
+  <path d="M300 280H355" stroke="#1E3A2F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M343 268L355 280L343 292" stroke="#1E3A2F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M575 280H630" stroke="#1E3A2F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M618 268L630 280L618 292" stroke="#1E3A2F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M890 280H945" stroke="#1E3A2F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M933 268L945 280L933 292" stroke="#1E3A2F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M1035 390C1035 438 864 450 760 450C606 450 523 436 460 410" stroke="#B64626" stroke-width="4" stroke-linecap="round"/>
+  <path d="M472 398L460 410L478 416" stroke="#B64626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="760" y="480" text-anchor="middle" fill="#B64626" font-family="Arial, sans-serif" font-size="20" font-weight="700">Final reply comes back to Feishu on your phone</text>
+</svg>

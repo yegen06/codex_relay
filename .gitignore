@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.vendor/
+var/
+docs/
+workspace/
+games/
+.venv/
+.pytest_cache/
+.codex
+docs/codex-status-*.md
+__pycache__/
+*.pyc
+tests/lightning_game.test.mjs
